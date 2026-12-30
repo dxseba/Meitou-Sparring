@@ -1,0 +1,19 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Enable Sparring"
+msgstr "Разрешить спарринги"
+
+msgid "Right-click a squad mate: Sparring, a one-on-one fight until one is down."
+msgstr "Нажмите правой кнопкой мыши на товарища по команде: Спарринг, бой один на один, пока один не сломается."
+
+msgid "Blunt blows while sparring"
+msgstr "Блестящие удары во время спарринга"
+
+msgid "A sparring blow's cut damage becomes blunt, so a spar knocks out instead of bleeding out."
+msgstr "Повреждение от спаррингового удара становится тупым, поэтому спарринг выбивается, а не истекает кровью."
+
+msgid "Sparring"
+msgstr "Спарринг"

@@ -15,6 +15,7 @@ public sealed class SparringMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         context.AddSettings(Settings);
         context.AddSystem("sparring", _ => new SparSystem(Settings, context.Population), SystemAnchor.End);
         context.AddUi(new SparMenu());
